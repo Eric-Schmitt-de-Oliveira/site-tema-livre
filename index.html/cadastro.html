@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Preencha o formulário para solicitar uma proposta de gestão condominial da Schmitt Síndicos Profissionais.">
+    <title>Cadastro — Schmitt Síndicos Profissionais</title>
+  </head>
+  <body>
+    <a href="#conteudo">Pular para o conteúdo</a>
+    <header id="topo">
+      <p>Schmitt Síndicos Profissionais</p>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="dados.html">Dados</a></li>
+          <li><a href="cadastro.html" aria-current="page">Cadastro</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="conteudo">
+      <h1>Solicite uma proposta de gestão</h1>
+      <p>Preencha os dados abaixo e entraremos em contato. Os campos marcados com * são obrigatórios.</p>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Seus dados</legend>
+          <p><label for="nome">Nome completo *</label> <input type="text" id="nome" name="nome" autocomplete="name" required></p>
+          <p><label for="email">E-mail *</label> <input type="email" id="email" name="email" autocomplete="email" required></p>
+          <p><label for="telefone">Telefone</label> <input type="tel" id="telefone" name="telefone" autocomplete="tel" pattern="\([0-9]{2}\) 9[0-9]{4}-[0-9]{4}" title="Use o formato (47) 99999-9999"></p>
+          <p><label for="data-reuniao">Data preferida para a reunião *</label> <input type="date" id="data-reuniao" name="data-reuniao" required></p>
+        </fieldset>
+        <fieldset>
+          <legend>Seu condomínio</legend>
+          <fieldset>
+            <legend>Tipo do condomínio *</legend>
+            <p><input type="radio" id="tipo-residencial" name="tipo" value="residencial" required> <label for="tipo-residencial">Residencial</label></p>
+            <p><input type="radio" id="tipo-comercial" name="tipo" value="comercial" required> <label for="tipo-comercial">Comercial</label></p>
+            <p><input type="radio" id="tipo-misto" name="tipo" value="misto" required> <label for="tipo-misto">Misto</label></p>
+          </fieldset>
+          <p><label for="unidades">Número de unidades (1 a 500) *</label> <input type="number" id="unidades" name="unidades" min="1" max="500" required></p>
+          <p><label for="taxa">Valor médio da taxa condominial (R$)</label> <input type="number" id="taxa" name="taxa" min="0" step="0.01"></p>
+          <p>
+            <label for="origem">Como nos conheceu? *</label>
+            <select id="origem" name="origem" required>
+              <option value="">Selecione uma opção</option>
+              <option value="indicacao">Indicação</option>
+              <option value="redes-sociais">Redes sociais</option>
+              <option value="busca">Busca na internet</option>
+              <option value="outro">Outro</option>
+            </select>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Interesses e mensagem</legend>
+          <fieldset>
+            <legend>Serviços de interesse</legend>
+            <p><input type="checkbox" id="srv-manutencao" name="servicos" value="manutencao"> <label for="srv-manutencao">Plano de manutenção predial</label></p>
+            <p><input type="checkbox" id="srv-inventario" name="servicos" value="inventario"> <label for="srv-inventario">Inventário dos bens do condomínio</label></p>
+            <p><input type="checkbox" id="srv-custos" name="servicos" value="custos"> <label for="srv-custos">Análise de custos</label></p>
+          </fieldset>
+          <p><label for="mensagem">Mensagem (até 300 caracteres)</label> <textarea id="mensagem" name="mensagem" rows="5" maxlength="300"></textarea></p>
+          <p><input type="checkbox" id="termos" name="termos" value="aceito" required> <label for="termos">Li e aceito os termos de uso dos dados informados *</label></p>
+        </fieldset>
+        <p>
+          <button type="submit">Enviar solicitação</button>
+          <button type="reset">Limpar formulário</button>
+        </p>
+      </form>
+    </main>
+    <footer>
+      <p>Todos os direitos reservados — Eric Schmitt de Oliveira — Turma DS25/M3 — 2026</p>
+    </footer>
+  </body>
+</html>

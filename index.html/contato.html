@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Endereço fictício, telefone, e-mail, horário de atendimento e formulário de mensagem da Schmitt Síndicos Profissionais.">
+    <title>Contato — Schmitt Síndicos Profissionais</title>
+  </head>
+  <body>
+    <a href="#conteudo">Pular para o conteúdo</a>
+    <header id="topo">
+      <p>Schmitt Síndicos Profissionais</p>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="dados.html">Dados</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+          <li><a href="contato.html" aria-current="page">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="conteudo">
+      <h1>Fale com a Schmitt Síndicos</h1>
+      <section>
+        <h2>Onde estamos</h2>
+        <address>
+          <p>Rua Exemplo, 67 — Gloria, Joinville — SC</p>
+          <p>E-mail: <a href="mailto:contato@exemplo.com.br">contato@exemplo.com.br</a></p>
+          <p>Telefone: <a href="tel:+5547999990000">(47) 99999-0000</a></p>
+        </address>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Joinville+SC" target="_blank" rel="noopener noreferrer">Ver a região no Google Maps (abre em nova aba)</a></p>
+      </section>
+      <section>
+        <h2>Horário de atendimento</h2>
+        <dl>
+          <dt>Segunda a sexta</dt>
+          <dd>8h às 18h</dd>
+          <dt>Sábado</dt>
+          <dd>8h às 12h</dd>
+          <dt>Domingos e feriados</dt>
+          <dd>Somente por mensagem</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>Envie uma mensagem</h2>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Sua mensagem</legend>
+            <p><label for="c-nome">Nome *</label> <input type="text" id="c-nome" name="nome" autocomplete="name" required></p>
+            <p><label for="c-email">E-mail *</label> <input type="email" id="c-email" name="email" autocomplete="email" required></p>
+            <p>
+              <label for="c-assunto">Assunto *</label>
+              <select id="c-assunto" name="assunto" required>
+                <option value="">Selecione um assunto</option>
+                <option value="duvida">Dúvida</option>
+                <option value="orcamento">Orçamento</option>
+                <option value="sugestao">Sugestão ou elogio</option>
+              </select>
+            </p>
+            <p><label for="c-mensagem">Mensagem *</label> <textarea id="c-mensagem" name="mensagem" rows="5" maxlength="300" required></textarea></p>
+          </fieldset>
+          <p>
+            <button type="submit">Enviar mensagem</button>
+            <button type="reset">Limpar</button>
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>Todos os direitos reservados — Eric Schmitt de Oliveira — Turma DS25/M3 — 2026</p>
+    </footer>
+  </body>
+</html>
